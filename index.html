@@ -193,10 +193,11 @@ main{max-width:760px;margin:auto;padding:12px 12px 80px}
     </div>
 
     <div class="formGrid">
-      <div><label for="custName" style="display:block;font-weight:700;margin-bottom:6px;">訂購人姓名（請盡量填寫全名）</label>
-      <input id="custName" placeholder="請填姓名，例如：陳小明" autocomplete="name" required>
-      <div style="font-size:12px;color:#777;margin:5px 0 8px;">為方便門市核對，請盡量填寫全名；若填寫暱稱，門市將電話確認訂購人姓名。</div></div>
-      <input id="custPhone" placeholder="聯絡電話（必填）" inputmode="tel" required>
+      <div><label for="custName" style="display:block;font-weight:700;margin-bottom:6px;">訂購人全名（必填）</label>
+      <input id="custName" placeholder="請填寫真實全名，例如：陳小明" autocomplete="name" required>
+      <div style="font-size:12px;color:#777;margin:5px 0 8px;">請填寫真實全名，方便門市核對訂單。</div></div>
+      <div><label for="custPhone" style="display:block;font-weight:700;margin-bottom:6px;">正確聯絡電話（必填）</label>
+      <input id="custPhone" placeholder="請填寫可正常接聽的聯絡電話" inputmode="tel" autocomplete="tel" required></div>
 
       <select id="pickupType">
         <option value="店取">店取</option>
@@ -226,7 +227,7 @@ main{max-width:760px;margin:auto;padding:12px 12px 80px}
     </div>
 
     <div class="priceNotice">※ 生鮮及部分商品價格可能依市場行情調整，網站價格僅供參考，實際售價以門市當日價格為準。</div>
-    <div class="orderNotice">※ 送出下單資料不代表訂單立即成立，實際取貨及送貨時間將由門市另行電話通知。</div>
+    <div class="orderNotice"><strong>訂購資料填寫須知</strong><div>請務必填寫<strong>真實全名及正確聯絡電話</strong>，以利門市確認訂單內容及金額。</div><div>若因資料錯誤、電話無法接通或無法取得聯繫，<strong>本店保留取消訂單的權利</strong>。</div><div>※ 送出下單資料不代表訂單立即成立；實際取貨及送貨時間由門市另行通知。</div></div>
     <button id="submitOrder" class="submitBtn">送出訂單</button>
     <div id="orderStatus" class="statusMsg"></div>
   </div>
